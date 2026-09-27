@@ -46,7 +46,9 @@ Modassir Raja
 Full Stack Web Developer
 
 🌐 Portfolio: https://modassirraja.vercel.app/
+
 💼 LinkedIn: https://www.linkedin.com/in/modassir-raja/
+
 🐙 GitHub: https://github.com/modassir-codes
 
 ---
