@@ -2,6 +2,7 @@ import React from 'react';
 import { ArrowUp, Github, Linkedin, Mail, FileDown } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/resumeData';
 import { useLanguage } from '../context/LanguageContext';
+import { SHOW_EDUCATION_SECTION } from '../config/features';
 
 interface FooterProps {
   onOpenResume: () => void;
@@ -55,9 +56,11 @@ export const Footer: React.FC<FooterProps> = ({ onOpenResume }) => {
             <a href="#experience" className="hover:text-black dark:hover:text-white transition">
               {t.nav.experience}
             </a>
-            <a href="#education" className="hover:text-black dark:hover:text-white transition">
-              {t.nav.education}
-            </a>
+            {SHOW_EDUCATION_SECTION && (
+              <a href="#education" className="hover:text-black dark:hover:text-white transition">
+                {t.nav.education}
+              </a>
+            )}
             <a href="#contact" className="hover:text-black dark:hover:text-white transition">
               {t.nav.contact}
             </a>

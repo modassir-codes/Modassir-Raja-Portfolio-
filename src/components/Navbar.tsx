@@ -5,6 +5,7 @@ import { ThemeSelector } from './ThemeSelector';
 import { LanguageSelector } from './LanguageSelector';
 import { useLanguage } from '../context/LanguageContext';
 import { PERSONAL_INFO } from '../data/resumeData';
+import { SHOW_EDUCATION_SECTION } from '../config/features';
 
 interface NavbarProps {
   onOpenResume: () => void;
@@ -62,7 +63,15 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume, onOpenContact }) =
         return;
       }
 
-      const sections = ['overview', 'projects', 'experience', 'about', 'skills', 'education', 'contact'];
+      const sections = [
+        'overview',
+        'projects',
+        'experience',
+        'about',
+        'skills',
+        ...(SHOW_EDUCATION_SECTION ? ['education'] : []),
+        'contact',
+      ];
       for (let i = sections.length - 1; i >= 0; i--) {
         const secId = sections[i];
         const el = document.getElementById(secId) || (secId === 'overview' ? document.getElementById('home') : null);
@@ -105,7 +114,9 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume, onOpenContact }) =
     { name: t.nav.experience, href: '#experience', id: 'experience' },
     { name: t.nav.about, href: '#about', id: 'about' },
     { name: t.nav.skills, href: '#skills', id: 'skills' },
-    { name: t.nav.education, href: '#education', id: 'education' },
+    ...(SHOW_EDUCATION_SECTION
+      ? [{ name: t.nav.education, href: '#education', id: 'education' }]
+      : []),
     { name: t.nav.contact, href: '#contact', id: 'contact' },
   ];
 

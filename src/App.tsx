@@ -12,6 +12,7 @@ import { EducationCertifications } from './components/EducationCertifications';
 import { ContactSection } from './components/ContactSection';
 import { ResumeModal } from './components/ResumeModal';
 import { Footer } from './components/Footer';
+import { SHOW_EDUCATION_SECTION } from './config/features';
 
 export default function App() {
   const [isResumeModalOpen, setIsResumeModalOpen] = useState(false);
@@ -91,8 +92,8 @@ export default function App() {
             {/* Work & Engineering Experience */}
             <Experience />
 
-            {/* Education & Certifications */}
-            <EducationCertifications />
+            {/* Education & Certifications (set SHOW_EDUCATION_SECTION = true in src/config/features.ts to re-enable) */}
+            {SHOW_EDUCATION_SECTION && <EducationCertifications />}
 
             {/* Contact Form & Direct Inquiries */}
             <ContactSection />

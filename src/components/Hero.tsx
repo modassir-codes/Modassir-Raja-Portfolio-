@@ -134,27 +134,26 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onOpenContact }) => {
             {/* Clean Portrait Presentation Card */}
             <div className="border border-black/15 dark:border-white/15 bg-black/[0.02] dark:bg-white/[0.02] rounded-xs font-mono overflow-hidden shadow-sm">
               {/* Photo Display Frame */}
-              <div className="relative group overflow-hidden bg-neutral-900 aspect-square flex items-center justify-center">
+              <div className="relative group overflow-hidden bg-neutral-900 aspect-[3/4] w-full flex items-center justify-center">
                 <img
-                  src={PERSONAL_INFO.avatar}
+                  src="/assets/aistudio/file_00000000a6c89211a54d788256c87c25_11cdeaae.png"
                   alt={PERSONAL_INFO.avatarAlt}
-                  referrerPolicy="no-referrer"
-                  className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.02]"
+                  className="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
                 />
-                
+
                 {/* Overlay vignette */}
                 <div className="absolute inset-0 border border-black/10 dark:border-white/10 pointer-events-none" />
+              </div>
 
-                {/* Bottom identification strip */}
-                <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between bg-black/85 backdrop-blur-md px-4 py-2.5 border border-white/15 text-white rounded-xs">
-                  <div>
-                    <span className="font-serif italic text-sm block text-white font-medium">Modassir Raja</span>
-                    <span className="font-mono text-[10px] text-neutral-300 uppercase tracking-wider block">Full Stack Web Developer</span>
-                  </div>
-                  <span className="text-[9px] font-mono uppercase tracking-wider px-2 py-0.5 border border-emerald-400/50 text-emerald-300 rounded-xs bg-emerald-950/40">
-                    Available
-                  </span>
+              {/* Bottom identification strip */}
+              <div className="flex items-center justify-between bg-black/90 px-4 py-2.5 border-t border-white/15 text-white">
+                <div>
+                  <span className="font-serif italic text-sm block text-white font-medium">Modassir Raja</span>
+                  <span className="font-mono text-[10px] text-neutral-300 uppercase tracking-wider block">Full Stack Web Developer</span>
                 </div>
+                <span className="text-[9px] font-mono uppercase tracking-wider px-2 py-0.5 border border-emerald-400/50 text-emerald-300 rounded-xs bg-emerald-950/40">
+                  Available
+                </span>
               </div>
 
               {/* Core Details Bar */}

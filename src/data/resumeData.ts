@@ -6,7 +6,7 @@ export const PERSONAL_INFO = {
   title: 'Full Stack Web Developer',
   location: 'Hyderabad, India',
   email: 'modassirraza722083@gmail.com',
-  github: 'https://github.com/modassir-raja',
+  github: 'https://github.com/modassir-codes',
   linkedin: 'https://linkedin.com/in/modassir-raja',
   avatar: profilePhoto,
   avatarAlt: 'Modassir Raja - Full Stack Web Developer Portrait Headshot',
